@@ -2,7 +2,7 @@
 
 Explore how projected precipitation extremes overlap with housing, population, social vulnerability, and land-use change in Harris County, Texas.
 
-[Open the dashboard](https://CECREH-2023.github.io/Climate-Housing-Exposure-Index-Harris-County-2020-2050-Dashboard/)
+[Open the dashboard](https://CECREH-2023.github.io/Climate-Housing-Exposure-Index-CHEI-Harris-County-2020-2050/)
 
 ## What you can explore
 
